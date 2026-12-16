@@ -134,8 +134,8 @@ src/
 Clone the repository:
 
 ```powershell
-git clone <your-repo-url>
-cd PulseJava
+git clone https://github.com/yan07-dev/pulse.git
+cd pulse
 ```
 
 Compile:
